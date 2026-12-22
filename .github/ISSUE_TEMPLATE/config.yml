@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas (Discussions)
+    url: https://github.com/PriyanshuGeTRekT/find-usb-device-disconnect-sound-windows/discussions
+    about: Ask how to use DingDetective, share what you found, or talk about ideas.
+  - name: Video guide
+    url: https://youtu.be/-_-o8nRvWsc
+    about: Watch how to find the device behind the random USB disconnect sound.

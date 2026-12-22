@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an idea for DingDetective
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: For example "I can't tell which of my two identical controllers disconnected".
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like DingDetective to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've tried
+      description: Other tools or workarounds, if any.
+
+  - type: markdown
+    attributes:
+      value: |
+        DingDetective only reads device information and stays offline. Ideas that change drivers or
+        power settings, or that need network access, probably won't fit, but feel free to discuss them in
+        [Discussions](https://github.com/PriyanshuGeTRekT/find-usb-device-disconnect-sound-windows/discussions).
